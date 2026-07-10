@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Image Gallery</h1>
+
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button onclick="filterImages('all')">All</button>
+            <button onclick="filterImages('nature')">Nature</button>
+            <button onclick="filterImages('city')">City</button>
+            <button onclick="filterImages('animal')">Animals</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery">
+
+            <img src="nature1.jpg" class="nature gallery-img" alt="Nature 1">
+            <img src="nature2.jpg" class="nature gallery-img" alt="Nature 2">
+
+            <img src="city1.jpg" class="city gallery-img" alt="City 1">
+            <img src="city2.jpg" class="city gallery-img" alt="City 2">
+
+            <img src="animal1.jpg" class="animal gallery-img" alt="Animal 1">
+            <img src="animal2.jpg" class="animal gallery-img" alt="Animal 2">
+
+        </div>
+
+        <!-- Main Viewer -->
+        <div class="viewer">
+
+            <button class="nav-btn" onclick="prevImage()">
+                ❮ Prev
+            </button>
+
+            <img id="mainImage" src="nature1.jpg" alt="Main Image">
+
+            <button class="nav-btn" onclick="nextImage()">
+                Next ❯
+            </button>
+
+        </div>
+
+        <!-- Image Counter -->
+        <div class="counter">
+            Image <span id="imageNumber">1</span> of 6
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button onclick="startSlide()">▶ Auto Play</button>
+            <button onclick="stopSlide()">⏹ Stop</button>
+        </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+
+        <span id="closeLightbox">&times;</span>
+
+        <img id="lightboxImg" src="" alt="Preview">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
